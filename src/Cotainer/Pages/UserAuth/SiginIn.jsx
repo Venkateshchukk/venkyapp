@@ -583,7 +583,7 @@ const Login = () => {
   );
 
   return (
-    <div className="min-h-screen relative overflow-hidden flex items-center justify-center">
+    <div className=" flex items-center justify-center">
       <div className="absolute inset-0 overflow-hidden">
         <div className="absolute top-1/4 left-1/4 w-96 h-96 bg-blue-400 rounded-full mix-blend-multiply filter blur-xl opacity-20 animate-pulse"></div>
         <div className="absolute top-3/4 right-1/4 w-96 h-96 bg-teal-400 rounded-full mix-blend-multiply filter blur-xl opacity-20 animate-pulse delay-1000"></div>
@@ -599,8 +599,7 @@ const Login = () => {
       <div className="absolute bottom-40 left-40 text-white/20 animate-bounce delay-1000">
         <FaParking className="w-7 h-7" />
       </div>
-
-      <Row className="min-h-screen w-full">
+      <Row className=" w-full">
         <Col
           xs={0}
           sm={0}
@@ -686,15 +685,14 @@ const Login = () => {
             </div>
           </div>
         </Col>
-
         <Col
           xs={24}
           sm={24}
           md={14}
           lg={10}
-          className="flex justify-center items-center min-h-screen"
+          className="flex justify-center items-center"
         >
-          <div className="w-full max-w-lg">
+          <div className="w-full">
             <Card className="bg-white/95 backdrop-blur-xl border-0 shadow-2xl rounded-3xl overflow-hidden">
               <div className="absolute top-0 left-0 right-0 h-1 bg-gradient-to-r from-blue-500 via-teal-500 to-green-500"></div>
 
